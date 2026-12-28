@@ -1,5 +1,7 @@
 # Presentation editor test automation
 
+[![CI](https://github.com/engaliraza/playwright-typescript-qa-portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/engaliraza/playwright-typescript-qa-portfolio/actions/workflows/ci.yml)
+
 Playwright and TypeScript tests for a small demo presentation editor, with proof that the tests
 notice when the product is broken. The editor was built for this project. It is not PowerPoint, and
 no AI service is called.
@@ -57,15 +59,17 @@ have their own configuration and never mix with the normal results.
 
 ### What has actually been run
 
-| Where                                  | Result                                                                  |
-| -------------------------------------- | ----------------------------------------------------------------------- |
-| Windows 11, Chromium                   | 59 of 59 passed, and 10 of 10 smoke tests in a narrow window            |
-| Windows 11, installed Microsoft Edge   | 59 of 59 passed                                                         |
-| API and AI-quality checks (no browser) | 60 of 60 passed                                                         |
-| Defect detection                       | 11 of 11 scenarios detected                                             |
-| Firefox and WebKit                     | No results yet: the development machine blocks them. Configured for CI. |
+| Where                        | What                                       | Result                                                                   |
+| ---------------------------- | ------------------------------------------ | ------------------------------------------------------------------------ |
+| Ubuntu Linux, GitHub Actions | Chromium                                   | 59 of 59 passed, and 10 of 10 smoke tests in a narrow window             |
+| Ubuntu Linux, GitHub Actions | Firefox                                    | 59 of 59 passed                                                          |
+| Ubuntu Linux, GitHub Actions | WebKit                                     | 58 of 59 passed, 1 skipped ([reason](docs/TEST-STRATEGY.md#not-covered)) |
+| Ubuntu Linux, GitHub Actions | API and AI-quality checks (no browser)     | 60 of 60 passed                                                          |
+| Ubuntu Linux, GitHub Actions | Defect detection                           | 11 of 11 scenarios detected                                              |
+| Windows 11                   | Chromium, and the installed Microsoft Edge | 59 of 59 passed in each                                                  |
 
-Results on Linux are in the repository's **Actions** tab.
+WebKit is the engine behind Safari, but this is not a test in Safari. Every push runs all of this again:
+[latest runs](https://github.com/engaliraza/playwright-typescript-qa-portfolio/actions/workflows/ci.yml).
 
 ## Commands
 
