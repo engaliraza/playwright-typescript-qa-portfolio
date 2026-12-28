@@ -1,0 +1,40 @@
+{
+  "theme": "harbor",
+  "slides": [
+    {
+      "section": "context",
+      "layout": "title",
+      "align": "left",
+      "title": "Piloto de Harborline: resultados y decisión",
+      "body": "Revisión para el equipo de operaciones, 2026"
+    },
+    {
+      "section": "approach",
+      "layout": "title-content",
+      "align": "left",
+      "title": "Cómo hicimos el piloto",
+      "body": "Una persona de contacto por región\nFormación breve antes de empezar"
+    },
+    {
+      "section": "results",
+      "layout": "split",
+      "align": "left",
+      "title": "La preparación es más rápida",
+      "body": "El sistema funciona en todos los centros del piloto\nMenos correcciones para los planificadores"
+    },
+    {
+      "section": "risks",
+      "layout": "title-content",
+      "align": "left",
+      "title": "Lo que puede retrasar el proyecto",
+      "body": "Equipos de red antiguos\nFormación en la temporada alta"
+    },
+    {
+      "section": "decision",
+      "layout": "title-content",
+      "align": "left",
+      "title": "Decisión para hoy",
+      "body": "Aprobar la ampliación a la región norte\nInternal use only"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "playwright-typescript-qa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright and TypeScript test automation for a presentation editor, including proof that the tests detect seeded defects.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "app": "node app/server/main.ts",
+    "test": "playwright test",
+    "test:flagship": "playwright test tests/e2e/presentation-persistence.spec.ts --project=chromium",
+    "test:smoke": "playwright test --grep @smoke --project=api --project=chromium",
+    "test:api": "playwright test --project=api",
+    "test:ai": "playwright test --project=ai-quality",
+    "test:a11y": "playwright test tests/accessibility --project=chromium",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:defects": "node defect-detection/run.ts",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run typecheck && npm run lint && npm run format:check"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
+    "eslint-plugin-playwright": "2.12.3",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0"
+  }
+}

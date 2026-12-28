@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Application data and logs
+.data/
+*.log
+*.db
+*.sqlite
+
+# Test output
+test-results/
+playwright-report/
+blob-report/
+all-blob-reports/
+defect-results/
+
+# Browser authentication state
+.auth/
+playwright/.auth/
+storage-state*.json
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+
+# Local notes
+PRIVATE*/
+private/
+*.private.*
+
+# Machine and editor configuration
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.claude/
+*.code-workspace
+
+# Packages
+*.zip
+*.tgz

@@ -1,0 +1,40 @@
+{
+  "theme": "orchard",
+  "slides": [
+    {
+      "section": "context",
+      "layout": "title-content",
+      "align": "left",
+      "title": "Scheduling used to hold every opening back",
+      "body": "Before the pilot, a new site waited 9 days for its first working schedule. Harborline was brought in to shorten that wait."
+    },
+    {
+      "section": "approach",
+      "layout": "split",
+      "align": "left",
+      "title": "We started small and listened",
+      "body": "Site leads chose their own start date.\nA coordinator stayed with each team until the first schedule was published."
+    },
+    {
+      "section": "results",
+      "layout": "quote",
+      "align": "center",
+      "title": "All 14 sites are live, and a new site is now ready in 4 days.",
+      "body": "Pilot summary"
+    },
+    {
+      "section": "risks",
+      "layout": "title-content",
+      "align": "left",
+      "title": "Two things still worry us",
+      "body": "Older network equipment makes updates slow at some locations.\nThe busy season leaves little time for training."
+    },
+    {
+      "section": "decision",
+      "layout": "title",
+      "align": "center",
+      "title": "Shall we continue with the northern region?",
+      "body": "We recommend yes. Internal use only"
+    }
+  ]
+}

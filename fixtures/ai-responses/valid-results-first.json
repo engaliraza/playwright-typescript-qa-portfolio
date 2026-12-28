@@ -1,0 +1,40 @@
+{
+  "theme": "harbor",
+  "slides": [
+    {
+      "section": "decision",
+      "layout": "title",
+      "align": "left",
+      "title": "Request: extend Harborline to the north",
+      "body": "The pilot met its goal and the team is ready to continue"
+    },
+    {
+      "section": "results",
+      "layout": "title-content",
+      "align": "left",
+      "title": "92% of schedules were right the first time",
+      "body": "14 sites took part\nFirst schedule ready in 4 days, compared with 9 days before"
+    },
+    {
+      "section": "context",
+      "layout": "title-content",
+      "align": "left",
+      "title": "Why we looked for a new tool",
+      "body": "Planners copied data between three systems\nCorrections arrived after the shift had started"
+    },
+    {
+      "section": "approach",
+      "layout": "title-content",
+      "align": "left",
+      "title": "What made it work",
+      "body": "Training in small groups\nA named contact for every question"
+    },
+    {
+      "section": "risks",
+      "layout": "split",
+      "align": "left",
+      "title": "Risks and owners",
+      "body": "Slow connections: infrastructure team\nTraining time: regional managers\nInternal use only"
+    }
+  ]
+}

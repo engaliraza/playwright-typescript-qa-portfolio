@@ -1,0 +1,40 @@
+{
+  "theme": "harbor",
+  "slides": [
+    {
+      "section": "context",
+      "layout": "title",
+      "align": "left",
+      "title": "Harborline pilot: results and next step",
+      "body": "Review for the operations leadership team, 2026"
+    },
+    {
+      "section": "approach",
+      "layout": "title-content",
+      "align": "left",
+      "title": "How we ran the pilot",
+      "body": "One coordinator for each region\nShort training before go-live\nWeekly review with the site leads"
+    },
+    {
+      "section": "results",
+      "layout": "split",
+      "align": "left",
+      "title": "Setup is faster",
+      "body": "Live at 14 sites\nSetup time down from 9 days to 4 days\n92% of schedules needed no manual correction"
+    },
+    {
+      "section": "risks",
+      "layout": "title-content",
+      "align": "left",
+      "title": "What could slow us down",
+      "body": "Sites with older network equipment\nTraining during the busy season"
+    },
+    {
+      "section": "decision",
+      "layout": "title-content",
+      "align": "left",
+      "title": "Decision for today",
+      "body": "Approve the rollout to the northern region\nInternal use only"
+    }
+  ]
+}
